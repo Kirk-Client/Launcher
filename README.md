@@ -1,11 +1,12 @@
-# Kirk Launcher
+# Kirk Launcher releases
 
-[Download the latest Windows installer](https://github.com/Kirk-Client/Launcher/releases/latest/download/KirkLauncher.exe)
+GitHub Releases are the binary distribution channel. This repository carries only
+metadata, checksums, and compatibility links—not installer binaries.
 
-Use **KirkLauncher.exe** from the latest release. It is the complete installer,
-including the launcher, loader, and Java runtime. Sign in to launch the products
-your account owns.
+- Windows x64: [legacy latest-download link](https://github.com/Kirk-Client/Launcher/releases/latest/download/KirkLauncher.exe)
+- macOS and Linux: select the matching operating system and CPU from the official
+  download page or the matching release assets.
 
-Versioned bootstrap executables in the repository are smaller web installers.
-The complete installer in Releases can be downloaded without the separate update
-service. Release assets include a SHA-256 checksum file.
+Only directories with release metadata represent supported builds. Verify the SHA-256
+checksum published with each asset before manual installation. The signed update
+manifest is the authoritative machine-readable release index.

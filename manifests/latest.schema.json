@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Kirk Launcher public release index",
+  "type": "object",
+  "required": ["version", "channel", "platforms"],
+  "properties": {
+    "version": { "type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$" },
+    "channel": { "enum": ["stable", "prerelease"] },
+    "platforms": { "type": "object" }
+  },
+  "additionalProperties": true
+}
