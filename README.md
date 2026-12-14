@@ -1,12 +1,9 @@
-# Kirk Launcher releases
+# Kirk Launcher downloads
 
-GitHub Releases are the binary distribution channel. This repository carries only
-metadata, checksums, and compatibility links—not installer binaries.
+Download the current installer for your operating system from the [latest release](https://github.com/Kirk-Client/Launcher/releases/latest):
 
-- Windows x64: [legacy latest-download link](https://github.com/Kirk-Client/Launcher/releases/latest/download/KirkLauncher.exe)
-- macOS and Linux: select the matching operating system and CPU from the official
-  download page or the matching release assets.
+- **Windows x64:** [Full installer](https://github.com/Kirk-Client/Launcher/releases/latest/download/Kirk.Launcher.exe) · [Small web installer](https://github.com/Kirk-Client/Launcher/releases/latest/download/KirkLauncher.exe)
+- **Linux x64:** [Self-extracting installer](https://github.com/Kirk-Client/Launcher/releases/latest/download/Linux.Kirk.Launcher.sh)
+- **macOS (Intel and Apple Silicon):** [Universal disk image](https://github.com/Kirk-Client/Launcher/releases/latest/download/Mac.Kirk.Launcher.dmg)
 
-Only directories with release metadata represent supported builds. Verify the SHA-256
-checksum published with each asset before manual installation. The signed update
-manifest is the authoritative machine-readable release index.
+The Windows update payload and updater are also attached to each release. Verify downloaded files against [SHA256SUMS.txt](https://github.com/Kirk-Client/Launcher/releases/latest/download/SHA256SUMS.txt). In-app updates use the launcher's signed update manifest.
